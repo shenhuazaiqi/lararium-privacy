@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Privacy Policy — Lararium</title>
+<meta name="description" content="Privacy policy for Lararium. Your family tree lives on your device. No ads, no trackers.">
+<style>
+  :root {
+    --ink: #1a1d26; --ink-soft: #4a5060; --line: #e4e7ee;
+    --bg: #ffffff; --bg-soft: #f6f8fb;
+    --navy: #07070c; --navy-2: #10121c;
+    --accent: #00e5cc; --accent-ink: #00857a;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+         color: var(--ink); background: var(--bg); line-height: 1.7; -webkit-font-smoothing: antialiased; }
+  header { background: radial-gradient(900px 420px at 20% -20%, #1b2140 0%, var(--navy-2) 50%, var(--navy) 100%);
+           color: #fff; padding: 56px 24px 96px; text-align: center; }
+  .brand { display: inline-flex; align-items: center; gap: 10px; font-weight: 700; letter-spacing: .04em; }
+  .brand .mark { width: 28px; height: 28px; border-radius: 8px;
+                 background: conic-gradient(from 45deg, var(--accent) 0 25%, transparent 0 50%, var(--accent) 0 75%, transparent 0); }
+  header h1 { font-size: clamp(28px, 6vw, 40px); margin-top: 22px; }
+  .meta { color: #9aa3b8; font-size: 14px; margin-top: 10px; }
+  main { max-width: 760px; margin: -56px auto 0; padding: 0 20px 64px; }
+  .card { background: #fff; border: 1px solid var(--line); border-radius: 16px;
+          box-shadow: 0 12px 32px rgba(10, 14, 30, .10); padding: 28px; margin-bottom: 40px; }
+  .card strong { color: var(--accent-ink); }
+  section { margin-bottom: 36px; }
+  h2 { font-size: 20px; margin-bottom: 12px; padding-left: 12px; border-left: 4px solid var(--accent); }
+  p, li { color: var(--ink-soft); }
+  ul { padding-left: 20px; margin: 8px 0; }
+  table { width: 100%; border-collapse: collapse; margin: 12px 0; font-size: 15px; }
+  th { background: var(--bg-soft); text-align: left; padding: 10px 12px; border: 1px solid var(--line); }
+  td { padding: 10px 12px; border: 1px solid var(--line); color: var(--ink-soft); }
+  footer { border-top: 1px solid var(--line); margin-top: 24px; padding-top: 20px; font-size: 14px; color: var(--ink-soft); }
+  @media (max-width: 520px) {
+    table, thead, tbody, tr, th, td { display: block; width: 100%; }
+    thead { display: none; }
+    tr { margin-bottom: 12px; border: 1px solid var(--line); border-radius: 10px; overflow: hidden; }
+    td { border: none; border-bottom: 1px solid var(--line); }
+    td:last-child { border-bottom: none; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="brand"><span class="mark"></span>Lararium</div>
+  <h1>Privacy Policy</h1>
+  <div class="meta">Effective date: December 9, 2026 &middot; Applies to version 1.0.0 (com.ay1px.tree)</div>
+</header>
+<main>
+  <div class="card">
+    <strong>The short version:</strong> Lararium is a local-first family tree app. Your family tree, photos, and memorial messages live on your device. We do not sell your data, show ads, or use trackers. An account is optional — you can use the app fully offline with no sign-up.
+  </div>
+
+  <section>
+    <h2>1. Overview</h2>
+    <p>This policy describes how Lararium ("the app") handles information. The app is built around a simple promise: your family's story stays with your family. Most data never leaves your device. An optional account (via Google sign-in) enables cloud sync and photo backup, and is described below.</p>
+  </section>
+
+  <section>
+    <h2>2. Information We Do NOT Collect</h2>
+    <ul>
+      <li>We do not collect your location, contacts, call log, SMS, or device identifiers beyond what is strictly needed.</li>
+      <li>We do not show ads or include third-party ad SDKs.</li>
+      <li>We do not include analytics or crash-reporting SDKs that phone home with usage data.</li>
+      <li>We do not sell, share, or trade your personal data with third parties.</li>
+      <li>Your offline family tree data is never uploaded unless you explicitly sign in and enable sync.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>3. Data Stored on Your Device</h2>
+    <table>
+      <thead><tr><th>Data</th><th>Purpose</th><th>Stored</th></tr></thead>
+      <tbody>
+        <tr><td>Family tree (people, relationships, dates, notes)</td><td>Build and browse your family tree</td><td>On this device only</td></tr>
+        <tr><td>Photos and portraits</td><td>Display family members and memorial tributes</td><td>On this device; optionally uploaded to cloud backup when signed in</td></tr>
+        <tr><td>Memorial messages (tributes, wishes)</td><td>Honor loved ones on the memorial wall</td><td>On this device; synced to cloud when signed in</td></tr>
+        <tr><td>App preferences (theme, language, reminders)</td><td>Restore your settings</td><td>On this device only</td></tr>
+      </tbody>
+    </table>
+    <p>Uninstalling the app removes all locally stored data.</p>
+  </section>
+
+  <section>
+    <h2>4. Optional Account &amp; Cloud Data</h2>
+    <p>Lararium works fully offline with no account. If you choose to sign in with Google (OAuth), the following applies:</p>
+    <ul>
+      <li><strong>Email</strong> &mdash; used to create and identify your account.</li>
+      <li><strong>Photos</strong> &mdash; uploaded to our cloud storage (Supabase) so they sync across your devices when signed in.</li>
+      <li><strong>Family data</strong> &mdash; synced to our cloud database only when you enable sync; local data remains on your device.</li>
+      <li>Sign-in is optional and can be removed by deleting your account (see below).</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>5. Permissions</h2>
+    <ul>
+      <li><strong>INTERNET</strong> &mdash; required only for cloud sync and photo upload when signed in.</li>
+      <li><strong>Camera / photo access</strong> &mdash; used only to attach photos to people and memorial tributes; never uploaded without your action.</li>
+      <li><strong>Notifications</strong> &mdash; used only to deliver the birthday and memorial-day reminders you configure.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>6. Children's Privacy</h2>
+    <p>The app is not directed at children under 13 and collects no personal information from anyone. Family trees may include names and dates of people of any age, provided by the account holder.</p>
+  </section>
+
+  <section>
+    <h2>7. Your Rights (GDPR / CCPA)</h2>
+    <p>You may request deletion of your account and associated cloud data at any time via the in-app account deletion screen, or by contacting us. Deleting your account removes your cloud data; locally stored data is removed by uninstalling the app.</p>
+  </section>
+
+  <section>
+    <h2>8. Data Security</h2>
+    <p>Locally stored data stays on your device. Cloud data is transmitted over encrypted connections. We do not store payment details &mdash; Pro subscriptions are processed by Google Play.</p>
+  </section>
+
+  <section>
+    <h2>9. Changes to This Policy</h2>
+    <p>If this policy changes, the updated version will be published on this page.</p>
+  </section>
+
+  <section>
+    <h2>10. Contact</h2>
+    <p><strong>Email:</strong> <a href="mailto:guojianpude@163.com">guojianpude@163.com</a></p>
+  </section>
+
+  <footer>&copy; 2026 Lararium &middot; Last updated December 9, 2026</footer>
+</main>
+</body>
+</html>
